@@ -1,0 +1,9 @@
+{
+  "appId": "com.kwikreceipt.app",
+  "appName": "KwikReceipt",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
