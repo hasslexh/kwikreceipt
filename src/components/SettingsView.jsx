@@ -283,7 +283,7 @@ export default function SettingsView({
 
       <div className="pt-1 text-center text-[11px] text-slate-400">
         <a
-          href="/privacy.html"
+          href="./privacy.html"
           target="_blank"
           rel="noopener noreferrer"
           className="underline hover:text-teal-700"

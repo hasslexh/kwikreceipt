@@ -1,5 +1,5 @@
 const CACHE_NAME = 'kwikreceipt-v1';
-const CORE_ASSETS = ['/', '/index.html', '/manifest.json', '/icon.svg', '/privacy.html'];
+const CORE_ASSETS = ['./', './index.html', './manifest.json', './icon.svg', './privacy.html'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
