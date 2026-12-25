@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "KwikReceipt — Fast Invoice & Receipt Maker",
+  "version": "1.0.0",
+  "description": "Create clean receipts & invoices in 10 seconds and share straight to WhatsApp Web. 100% offline, no login needed.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "KwikReceipt — Open Receipt Maker",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
